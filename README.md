@@ -1,19 +1,27 @@
-# Hi there, I'm Edward 👋
+# Edward Mwangi
 
-### I am a passionate Software Engineer, eager to learn and build impactful products and use technology to make a difference.
+**Software Engineer** · Nairobi, Kenya
 
-#### 📧Gmail:edwardofficial25@gmail.com
+I build web and mobile applications, working across backend services, databases and user interfaces.
 
+## Technical skills
 
-## Languages and Tools ⚙️:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | Java, Python, PHP, JavaScript, TypeScript |
+| **Backend** | Spring Boot, Django |
+| **Frontend and mobile** | React, React Native |
+| **Data and services** | MySQL, Firebase |
+| **Design** | Figma |
 
-## Connect with me on social platforms:
-####  Linked-in : https://www.linkedin.com/in/edward-mwangi-0148b923a/
+## Selected projects
+
+| Project | Description | Built with |
+| :--- | :--- | :--- |
+| [CRM-Django](https://github.com/EddyMunga/CRM-Django) | Lead management application for creating, viewing, updating and deleting leads | Python, Django |
+| [WordQuill](https://github.com/EddyMunga/WordQuill) | Backend for a writing platform, in early development | Java, Spring Boot |
+| [Astro](https://github.com/EddyMunga/Astro) | Mobile app interface with an onboarding flow | TypeScript, React Native |
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/edward-mwangi-0148b923a/) · [Email](mailto:edwardofficial25@gmail.com)
